@@ -1,0 +1,4 @@
+method,n_gs,mean_raw_gl_auc_vs_random,runs
+Fused,100,0.34874797933884305,200
+R-learner,100,-0.057915880165289264,200
+DR-learner,100,0.3338273966942149,200

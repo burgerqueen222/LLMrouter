@@ -1,0 +1,603 @@
+﻿task,field,topic,collection_batch,source_run,answer_backend,gemini_gs,gemma_gs,max_positive_score,gl,pb_a_model,pb_b_model,pb_raw_vote,pl
+643796de687003869b5de46a,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,29,30,80,-1,gemma,gemini,-1,1
+cc44401239817f46b56b4835,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,82,70,109,12,gemma,gemini,0,0
+4d8572153bf1cf6c0484b643,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex,vertex_ai,60,45,75,15,gemma,gemini,-1,1
+6e43da4709d5678b0d6638e6,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,61,40,69,21,gemma,gemini,-1,1
+e6a65e76b7092d4d60483836,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,25,32,87,-7,gemma,gemini,-1,1
+fcaeeb66362e80e270cc9711,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,63,36,66,27,gemini,gemma,0,0
+01c29e32c8c6c176e7e60afb,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,26,33,57,-7,gemma,gemini,0,0
+aec20c12134a8f7769c6eeb6,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,23,27,56,-4,gemini,gemma,1,1
+51d484e67623e0693d8a6b76,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,63,38,91,25,gemma,gemini,-1,1
+456351b44c40c137648b2f8d,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex,vertex_ai,37,21,57,16,gemma,gemini,0,0
+46fb5981c5ca74280343b416,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,18,20,37,-2,gemini,gemma,0,0
+18bc6f2536cc17b4430b5448,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex_v5,vertex_ai,26,24,54,2,gemma,gemini,-1,1
+2389ab1ca1888cf9e9641281,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,34,34,60,0,gemma,gemini,-1,1
+8c4a212c39a9ef81c48b6881,Finance,"Market Microstructure, Trading & Liquidity",pilot,pilot,gemini_developer_api,30,26,57,4,gemma,gemini,-1,1
+9c97c0e72466f6864b96083c,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,33,22,66,11,gemini,gemma,1,1
+96c8264377c0cec6409fb968,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,35,36,50,-1,gemini,gemma,1,1
+3c9d539bfe62c6481a4ee766,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,35,36,63,-1,gemma,gemini,-1,1
+9be683184c8a49a118c382f2,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,61,36,88,25,gemini,gemma,-1,-1
+85b28cf6338a28ac1149198e,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,39,19,77,20,gemini,gemma,1,1
+a2b998c164e2218883a18cf4,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,48,24,96,24,gemini,gemma,1,1
+a69235c6c14cf8964deee783,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,39,19,103,20,gemini,gemma,0,0
+9ded6978c5236e3e6444a1cf,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,61,24,100,37,gemini,gemma,1,1
+af46e54e32ac9de68c9d1736,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,54,68,92,-14,gemma,gemini,-1,1
+61a2fa497c3f82e81981bce8,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,44,42,167,2,gemini,gemma,1,1
+83186c31b41caf228998e8a8,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,36,43,75,-7,gemma,gemini,-1,1
+3911aa828f48cd0981bc286e,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,54,28,69,26,gemma,gemini,-1,1
+6426c8cb367e0407f40c9899,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,23,27,66,-4,gemini,gemma,0,0
+3994aa8623efa4ce716c6ed5,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex_v5,vertex_ai,78,49,131,29,gemini,gemma,0,0
+381088c89bea891a4c22f641,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,33,26,103,7,gemma,gemini,-1,1
+238e081884ac92118b6fc9ab,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,26,26,43,0,gemini,gemma,0,0
+c18e869821fa8cea481312b9,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex_v5,vertex_ai,24,25,84,-1,gemma,gemini,-1,1
+9677be289886430c6fc490c6,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,69,21,79,48,gemma,gemini,-1,1
+7ee3825f9dca7696c1e34694,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,50,50,73,0,gemma,gemini,-1,1
+36efe9e547d3914c28a636c9,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,84,56,121,28,gemma,gemini,-1,1
+3e5697ef3ad614624c8c6ed9,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,43,31,111,12,gemma,gemini,-1,1
+3e1afa87444d35e6c66c9e92,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,48,30,88,18,gemini,gemma,1,1
+6e336968314f7c2caad9e45e,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,39,18,58,21,gemma,gemini,-1,1
+e453921e6e9764f36acfcda8,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex_v5,vertex_ai,0,17,158,-17,gemma,gemini,-1,1
+5463c217a3ed69964ee9cf82,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,35,38,45,-3,gemini,gemma,0,0
+687b74c0c0896c9c3e62947f,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex_v5,vertex_ai,27,20,69,7,gemma,gemini,-1,1
+0940f492886c738e66cb794c,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,23,0,100,23,gemini,gemma,0,0
+20c40666c7c97fe88f9b3449,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex_v5,vertex_ai,36,20,68,16,gemini,gemma,1,1
+658f4e6ced1099a34e62937c,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,55,47,55,8,gemini,gemma,-1,-1
+e14653c439e8af956e7dcc26,Finance,"Market Microstructure, Trading & Liquidity",pilot,pilot,gemini_developer_api,63,58,89,5,gemma,gemini,-1,1
+c6ea4243d96eec873c51f692,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,59,41,74,18,gemini,gemma,0,0
+ca946cf83ee263164da9597e,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,88,66,146,22,gemma,gemini,-1,1
+aed6c47e59e12c336f6cb489,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,11,0,80,11,gemini,gemma,1,1
+3c66f91c7cfa856249e3eed4,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,6,-5,74,11,gemma,gemini,-1,1
+8c287c989132a41f8e1648ba,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex_v5,vertex_ai,67,46,99,21,gemma,gemini,-1,1
+80e9d60b24c96f93c487c667,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,56,38,66,18,gemma,gemini,-1,1
+e4acc1846dd692e357e690f3,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,29,16,73,13,gemma,gemini,-1,1
+acc46de1a24fc673e6e38995,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex_v5,vertex_ai,55,54,66,1,gemini,gemma,1,1
+d6f526ac913c394ce7ee8d64,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,19,6,66,13,gemma,gemini,-1,1
+c306978680ce97cc63f42b94,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,40,1,76,39,gemma,gemini,-1,1
+fbe7689c2cc706489639304b,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,34,34,37,0,gemma,gemini,-1,1
+96cb2e664f90c96788c7430f,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,25,10,36,15,gemini,gemma,1,1
+7f409b9386e87497c0c626c8,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,32,21,48,11,gemini,gemma,0,0
+c837f248c63ec90f904679b6,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,42,73,113,-31,gemma,gemini,-1,1
+78e8f04c94697623c7c97b60,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,9,-16,63,25,gemini,gemma,1,1
+96c7c06878e24793f096ce4b,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,28,7,94,21,gemma,gemini,-1,1
+92638c06b04794e9cfc74668,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,65,17,91,48,gemma,gemini,-1,1
+87396c98b46e274900cfc628,Finance,"Financial Markets, Institutions & Macro/Policy",formal,remaining_vertex_v5,vertex_ai,71,36,78,35,gemini,gemma,1,1
+279e26fc3ecd836a448e5691,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,49,36,73,13,gemini,gemma,0,0
+ed62f8e6c59693c834a1740e,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,46,46,61,0,gemma,gemini,0,0
+3ec38ecf61a256844d9e7639,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,46,30,62,16,gemma,gemini,-1,1
+e9c524efbe9843a3c647d661,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,0,0,84,0,gemini,gemma,1,1
+c8e95246e337f4cd6a613be9,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,6,0,74,6,gemma,gemini,-1,1
+634e823f4ac9719cee965d86,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,109,88,129,21,gemma,gemini,-1,1
+53df689147ec64c8e7e239a6,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,48,17,86,31,gemma,gemini,-1,1
+c1e3d2c8af79344e6986e566,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,34,33,86,1,gemma,gemini,-1,1
+c818942e9e75daf3c66ee634,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,0,0,71,0,gemini,gemma,0,0
+27e1a894fc6ed53c39eeb646,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,95,58,122,37,gemini,gemma,1,1
+e64e99e6c63827fadc341a56,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,58,25,92,33,gemma,gemini,-1,1
+6ee71fd86e6492c33a9c5949,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,54,54,73,0,gemma,gemini,0,0
+2afa19b8219898c818c3e644,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,58,39,76,19,gemma,gemini,-1,1
+20764f2cb89386e9c067c964,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,45,15,68,30,gemma,gemini,-1,1
+a1a8f98ec83491a6b28248c1,Finance,"FinTech, Crypto & Digital Assets",formal,remaining_vertex_v5,vertex_ai,57,48,80,9,gemini,gemma,1,1
+4466297786fe5cf389b0c90c,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,33,19,54,14,gemini,gemma,1,1
+8e79ba69493606c8fc54c270,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,15,18,67,-3,gemma,gemini,-1,1
+993ce66b0c827f49847c06e5,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,48,35,94,13,gemma,gemini,-1,1
+06cee946b7fc26947392c088,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,101,106,144,-5,gemma,gemini,0,0
+343bf0c67c29490c7e886961,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,28,-11,43,39,gemini,gemma,1,1
+234ce18ba398b291fa8c8618,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,44,56,63,-12,gemini,gemma,0,0
+8c292e88346a381fa1c18b92,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,63,9,83,54,gemma,gemini,-1,1
+392c34b8fa8a19c881812c6e,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,45,51,79,-6,gemma,gemini,0,0
+638f98b1212cc18ba49188ea,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,52,32,78,20,gemma,gemini,-1,1
+888818bc091f6c2c9a23a1e4,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,1,13,64,-12,gemini,gemma,0,0
+3c8219e988f4caa886b1201e,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,66,44,72,22,gemma,gemini,-1,1
+5324474cbb1b66354818f8c0,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,10,26,86,-16,gemini,gemma,1,1
+a8c848fa8c213861194291be,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,50,20,80,30,gemma,gemini,-1,1
+36a81118b8892c2f4c5e984a,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,40,26,74,14,gemma,gemini,-1,1
+8513b84566332e1bfc4440c7,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,33,27,52,6,gemma,gemini,0,0
+7c8141c50b386b48354f2e46,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex_v5,vertex_ai,15,24,89,-9,gemma,gemini,0,0
+c56561187840234c4b0b43cf,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,51,51,68,0,gemini,gemma,1,1
+182c1a7948be8298fa1c68f3,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,33,33,70,0,gemini,gemma,1,1
+b12f1862c19aa23e898c1488,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,42,21,71,21,gemma,gemini,-1,1
+79fe82a6a3cb418c9f861182,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,38,27,72,11,gemma,gemini,-1,1
+7cc2481918e238aab618f892,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,82,37,105,45,gemma,gemini,-1,1
+fb92e2c31488c8aa29168188,Finance,International Finance & FX Hedging,pilot,pilot,gemini_developer_api,22,5,80,17,gemini,gemma,-1,-1
+491cc298f862e2baa18881a3,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,47,18,71,29,gemini,gemma,1,1
+8b2c938188ca224189af196e,Finance,"Financial Markets, Institutions & Macro/Policy",formal,remaining_vertex_v5,vertex_ai,52,52,84,0,gemma,gemini,0,0
+1c36ba8e82a27cf1b1f89498,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,47,18,69,29,gemini,gemma,1,1
+e1ab9841a38c89602f28128c,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,9,9,72,0,gemini,gemma,1,1
+8319c9bc8081a3a46f28e128,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,58,60,91,-2,gemini,gemma,1,1
+1e38ce62a63197067ebc24cf,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,19,0,79,19,gemma,gemini,-1,1
+61139c8c4221f9b8833aea88,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,44,26,62,18,gemini,gemma,1,1
+cf68d44643b7154cc283150b,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,14,20,66,-6,gemma,gemini,-1,1
+14b265c3b38c674bf4c84501,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,47,18,89,29,gemma,gemini,-1,1
+c24f1c14347b88b604a65c53,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,7,4,43,3,gemini,gemma,1,1
+231ce11907be2e6f2766c8ac,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,42,35,81,7,gemma,gemini,-1,1
+2112636a81c896aeb9a94cdc,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,60,28,113,32,gemini,gemma,1,1
+11aa99fc82c12646bc6893de,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,49,1,59,48,gemma,gemini,-1,1
+f4541b450c6263436978b18c,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,58,28,75,30,gemini,gemma,1,1
+436f5b8bc1ebc24150478436,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,33,13,59,20,gemma,gemini,-1,1
+3ce91e5ccd6968e432f6749a,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,46,39,116,7,gemma,gemini,0,0
+c6b42c67398e6f807344909c,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,62,25,73,37,gemma,gemini,-1,1
+863b9ccfc896e26037794840,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,59,33,62,26,gemini,gemma,1,1
+9e8de16e732a5664c4f2ec39,Finance,"FinTech, Crypto & Digital Assets",formal,remaining_vertex_v5,vertex_ai,11,26,92,-15,gemini,gemma,1,1
+c6c46c088e246697b94970f3,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,33,28,79,5,gemini,gemma,1,1
+c14e1b2b9ca8a6683a6219d1,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex_v5,vertex_ai,54,26,74,28,gemini,gemma,1,1
+61edd6c19c681a8234a2a91b,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,20,10,102,10,gemini,gemma,1,1
+c89abf106dae22c31a698461,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,121,93,140,28,gemma,gemini,-1,1
+63e11cab6214ae8a92869cd1,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,18,6,33,12,gemini,gemma,1,1
+8909acde8631a6924e6c121b,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,64,44,70,20,gemini,gemma,0,0
+9270419646ce7cf093c768b8,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,47,29,54,18,gemini,gemma,1,1
+6f724286e6c69b499c307c08,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,63,-2,66,65,gemini,gemma,1,1
+f40e348c24bb7231c5614568,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,52,31,83,21,gemma,gemini,-1,1
+19d68c61169289caa2bc4c3e,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex_v5,vertex_ai,47,47,52,0,gemma,gemini,-1,1
+afea1cca298d961841b29636,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,55,49,61,6,gemini,gemma,0,0
+9ad296e36cd436c1a91b1288,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,50,24,59,26,gemma,gemini,-1,1
+14a2c88691f288cb2e9e3a18,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,41,21,87,20,gemma,gemini,-1,1
+2c12a61d8826e31dabc96499,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,65,63,87,2,gemma,gemini,-1,1
+37ae64694a8e6c25f1c9e3d2,Finance,Taxation & Cross-Border Structuring,pilot,pilot,gemini_developer_api,88,27,133,61,gemini,gemma,-1,-1
+c2768f67c386eb049459409c,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,51,33,92,18,gemini,gemma,1,1
+91ea5c486e239d6f36c8e417,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,35,35,102,0,gemma,gemini,-1,1
+a0fb14b4845312653c684c57,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,45,38,52,7,gemma,gemini,-1,1
+8df42e83cb6a769a91612c19,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,28,47,72,-19,gemini,gemma,0,0
+c8969c7740c2bf68363e4079,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,42,41,66,1,gemma,gemini,-1,1
+ee97d8651c94326c4da26e3f,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,41,28,80,13,gemma,gemini,-1,1
+b9d96a1e9c12d148a3261c86,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,42,34,105,8,gemma,gemini,-1,1
+22c31bc868191e418858afa9,Finance,"FinTech, Crypto & Digital Assets",formal,remaining_vertex_v5,vertex_ai,47,41,86,6,gemini,gemma,0,0
+692dea546e133e7c4fc8968b,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,0,0,65,0,gemma,gemini,-1,1
+41c352e9ce86736afc4e6d79,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,73,39,126,34,gemini,gemma,1,1
+e35a92fed361796c4c6b489e,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,25,36,92,-11,gemma,gemini,0,0
+c89a23dec5fce314c6496e76,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,58,43,131,15,gemini,gemma,1,1
+dce943c5ea7836e14ef96c26,Finance,"Regulation, Compliance & Ethics",pilot,pilot,gemini_developer_api,75,53,100,22,gemini,gemma,0,0
+8fc2343a79cc9d619e6e64e5,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,32,7,124,25,gemini,gemma,0,0
+e160b23ef8a3b586703a2ad7,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,17,-9,68,26,gemma,gemini,-1,1
+6460912c3ec6a1abd82a8917,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,44,26,60,18,gemma,gemini,-1,1
+c884c09b9c684769732630fe,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,21,26,26,-5,gemini,gemma,0,0
+a2dbc89c63c18401e9aa1266,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,70,31,88,39,gemma,gemini,-1,1
+fe8664e3e9214e6cd7391c5a,Finance,"FinTech, Crypto & Digital Assets",pilot,pilot,gemini_developer_api,59,24,126,35,gemma,gemini,-1,1
+2b61a610a4ac61d8c9e9a238,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,34,49,77,-15,gemma,gemini,-1,1
+8b1626cca821a6d9e14c3a91,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,41,28,99,13,gemini,gemma,1,1
+6674c0c3e807998266994bcf,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,0,0,78,0,gemma,gemini,-1,1
+661813f9dc9c82246ea1a9bd,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,34,-17,82,51,gemma,gemini,-1,1
+38c7924aa1ff482c9e1168b8,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,42,15,91,27,gemini,gemma,1,1
+42b76849ecc63769b9c8f007,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,57,50,74,7,gemini,gemma,1,1
+28f9400ecc874660399cb756,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,27,13,97,14,gemini,gemma,1,1
+370b368352edb812fa6a04ae,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,29,27,68,2,gemini,gemma,1,1
+d1c21312a6aab8c9e8192664,Finance,International Finance & FX Hedging,pilot,pilot,gemini_developer_api,30,6,61,24,gemma,gemini,-1,1
+8481888ab71fac9263c119e2,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,17,14,67,3,gemini,gemma,0,0
+1d88bcc43743f552461246b0,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,29,44,102,-15,gemini,gemma,1,1
+cb6989cefc664423c7894007,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,24,22,56,2,gemma,gemini,-1,1
+8e50a93ec7664db8647d0663,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,41,56,88,-15,gemma,gemini,-1,1
+c001e37b7ca9ce6e2161826f,Finance,"FinTech, Crypto & Digital Assets",formal,remaining_vertex_v5,vertex_ai,24,23,91,1,gemma,gemini,-1,1
+b6c3554413788fcc2b0146c4,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,40,37,49,3,gemini,gemma,1,1
+6e81c31e2c6b8ef6c24770a9,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,-5,-5,77,0,gemma,gemini,-1,1
+c7d44b5c3b186138f2506414,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,58,49,90,9,gemma,gemini,-1,1
+5cf478460448b33657912b1c,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,43,30,51,13,gemma,gemini,-1,1
+7214cfb534ac86365b068144,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,49,50,86,-1,gemini,gemma,1,1
+224b3cae6f91399da8186c16,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,15,9,85,6,gemma,gemini,-1,1
+ee6b1923f3a1862c7c5ec067,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,54,51,99,3,gemini,gemma,1,1
+ba7635238180eaadc380e2b6,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,79,47,121,32,gemini,gemma,0,0
+3e186356d7802b2eb3aa9a08,Finance,Taxation & Cross-Border Structuring,pilot,pilot,gemini_developer_api,30,20,69,10,gemma,gemini,-1,1
+0ea5a8db2581823b03a3e766,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,60,45,119,15,gemini,gemma,1,1
+66aa0d1058e3a3b828a2b37e,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,30,37,80,-7,gemini,gemma,1,1
+8eab3309603a1a2b18e2d675,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,71,45,102,26,gemma,gemini,-1,1
+de5a3688be270a23b3b0a615,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,37,3,88,34,gemma,gemini,-1,1
+5aa88431e03b07e6629ab3d2,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,41,43,83,-2,gemini,gemma,1,1
+b008a1325e66db73eba9a238,Finance,Corporate Finance,pilot,pilot,gemini_developer_api,35,21,46,14,gemini,gemma,0,0
+a9e830a773e2a8621d65bb03,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,27,27,62,0,gemini,gemma,1,1
+23b5a7d100e8bae306638a29,Finance,"FinTech, Crypto & Digital Assets",formal,remaining_vertex_v5,vertex_ai,29,28,82,1,gemini,gemma,1,1
+bb2031673ae803da68e16a52,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,58,15,134,43,gemma,gemini,-1,1
+e1aeda8869305323bab706a2,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,31,33,52,-2,gemini,gemma,0,0
+3638968f6709c40ec9724b0c,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,60,44,77,16,gemma,gemini,-1,1
+ce4dc39d4f796e586a61328e,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,58,64,97,-6,gemini,gemma,1,1
+963661fc46982ac19821bdea,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,58,58,73,0,gemma,gemini,-1,1
+a202760db689e3aa31e356b8,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,3,-6,95,9,gemini,gemma,1,1
+01d8ae3b6a683ab0b6735e22,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,77,48,83,29,gemma,gemini,-1,1
+a1e2be85a2037d66608ad33b,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,44,28,70,16,gemma,gemini,-1,1
+6a1068a23ec6dbae3b823750,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,27,31,83,-4,gemini,gemma,-1,-1
+b8b37361ead260e052ea8a36,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,39,15,75,24,gemma,gemini,-1,1
+b7038ed520aae6663f83ba12,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,30,14,108,16,gemma,gemini,-1,1
+1de8135a22be6b380a763a70,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,19,19,80,0,gemma,gemini,-1,1
+3aaa781e06e326780b35abd2,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,6,17,62,-11,gemini,gemma,0,0
+983053d28ab617a3b32eea06,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,49,17,86,32,gemini,gemma,1,1
+b637aae8105bd8203e23a896,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,16,5,23,11,gemma,gemini,-1,1
+2a127e1384b2a86898f19ccf,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,14,4,31,10,gemma,gemini,-1,1
+d958c710c75d6bfffdf4b263,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,8,4,89,4,gemini,gemma,1,1
+f62b7f7bcd35c18d94c56ff6,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,31,34,91,-3,gemma,gemini,-1,1
+d1530ab26e2e800aa7387b63,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,17,5,64,12,gemma,gemini,-1,1
+2b6ebd8a7aae367301508372,Finance,Investment Strategy & Portfolio Design,pilot,pilot,gemini_developer_api,26,27,121,-1,gemma,gemini,-1,1
+e63e06085b688adb71323a2a,Finance,"Financial Markets, Institutions & Macro/Policy",formal,remaining_vertex_v5,vertex_ai,45,0,120,45,gemini,gemma,1,1
+2e308a606a3b7a3dbed15287,Finance,"Financial Markets, Institutions & Macro/Policy",formal,remaining_vertex_v5,vertex_ai,56,50,163,6,gemma,gemini,-1,1
+2718b7ea3a630d068825eb3a,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,0,6,60,-6,gemini,gemma,-1,-1
+ffd63d55d476098214f7bbfc,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,87,13,171,74,gemma,gemini,-1,1
+716d9ccc5fb2ff657b43cf8d,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,45,35,130,10,gemini,gemma,1,1
+d2f67df5cfb8b4315c796fcd,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,100,76,133,24,gemma,gemini,-1,1
+4472ff1b6ddb7fc595843cf6,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,45,44,88,1,gemini,gemma,1,1
+fdf075635bfdbf6cd2892741,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,43,17,69,26,gemma,gemini,-1,1
+7f2f81fd9dd3f4c5be6b7c65,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,38,19,68,19,gemini,gemma,1,1
+431f6cbb5c6dfedf58727f96,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,37,19,58,18,gemini,gemma,1,1
+6dff2b9fbdf74355f71c66c8,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,30,34,117,-4,gemma,gemini,-1,1
+432bcf08761684c4cf1b4553,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,23,30,70,-7,gemini,gemma,0,0
+c266ce27b36c78910efe138a,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,35,35,94,0,gemma,gemini,-1,1
+b607ce69809c42c4086f7369,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,22,20,88,2,gemini,gemma,1,1
+9796c708c04b1362fe64948c,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,23,23,70,0,gemma,gemini,-1,1
+eca7bdee94665493cf1a6823,Finance,"Financial Markets, Institutions & Macro/Policy",formal,remaining_vertex_v5,vertex_ai,23,5,51,18,gemma,gemini,-1,1
+c3d06f45142b644b3c381857,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,58,37,100,21,gemini,gemma,1,1
+c6876b9e6e7982906c3c4f04,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,54,42,112,12,gemma,gemini,-1,1
+607466b57d03896d3486aeea,Finance,Accounting & Financial Statement Analysis,pilot,pilot,gemini_developer_api,54,15,85,39,gemini,gemma,1,1
+8b67e1a37ba0d2836e6a0523,Finance,Investment Strategy & Portfolio Design,pilot,pilot,gemini_developer_api,32,13,125,19,gemma,gemini,-1,1
+6a94f3286ee47cec3c10d569,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,14,22,89,-8,gemma,gemini,-1,1
+6e7166ec94e8c39f2af853d4,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,8,8,77,0,gemini,gemma,0,0
+85f57c448686c09123b13b44,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,63,20,96,43,gemma,gemini,-1,1
+ce9a84f238e6ed6147ca6593,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,9,9,47,0,gemma,gemini,-1,1
+2b2486c2a9eca2381889f118,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,12,4,57,8,gemma,gemini,0,0
+677f228b41e3c90e1a9e6c6c,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,25,17,64,8,gemma,gemini,0,0
+cb234189e4819126caf28a88,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,29,23,121,6,gemma,gemini,-1,1
+8863ac81a82214b291ec83f9,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,49,14,104,35,gemma,gemini,-1,1
+11438c888c22f9ebaa2896b1,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,41,25,53,16,gemini,gemma,1,1
+aec8942a8cf9cb1828362181,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,31,20,58,11,gemini,gemma,1,1
+8ac6f233108be8c12981a948,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,36,22,64,14,gemini,gemma,1,1
+c963ef87ebc412261c26ae70,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,16,18,79,-2,gemma,gemini,0,0
+d34d96a4fe7e8c6ed25369c1,Finance,"Financial Markets, Institutions & Macro/Policy",formal,remaining_vertex_v5,vertex_ai,77,68,136,9,gemini,gemma,0,0
+698902f8c1ca18174b382e8a,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,24,8,42,16,gemini,gemma,1,1
+66c931189c14af088b2e8a82,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,53,56,103,-3,gemini,gemma,0,0
+988114267c3f821ea8b3ca89,Finance,"Market Microstructure, Trading & Liquidity",pilot,pilot,gemini_developer_api,28,15,75,13,gemma,gemini,-1,1
+386cb054fa2c3485114b6487,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,11,9,20,2,gemini,gemma,-1,-1
+6c23419a281c9f7888a7feb1,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,63,39,91,24,gemini,gemma,1,1
+846cc91f29eb2318868a181a,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,22,22,91,0,gemma,gemini,-1,1
+12c143f8c211a89aeb958868,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,89,15,135,74,gemini,gemma,1,1
+74f96b4e9c6782c0c369802b,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,50,11,71,39,gemini,gemma,1,1
+609e4077c3f9b26794c488c6,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,41,19,103,22,gemini,gemma,1,1
+8139181c684effbca228983a,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,51,27,87,24,gemma,gemini,-1,1
+48790b72c59e3f6c9647c860,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,71,40,76,31,gemini,gemma,1,1
+91e69ac168d1693c26ae48b2,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,37,33,65,4,gemini,gemma,0,0
+cd1bcf8b53fdf7495f67625f,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,124,98,141,26,gemma,gemini,-1,1
+1c7f7bf456cfb5f49f3d862d,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,25,18,72,7,gemini,gemma,1,1
+65d468e394e79f321dae6c3c,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,16,10,76,6,gemma,gemini,-1,1
+d4983986c111ae1aeb6c2926,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,-10,-4,128,-6,gemini,gemma,1,1
+6e78dd5193c63a469e72c4ef,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex_v5,vertex_ai,54,34,90,20,gemma,gemini,-1,1
+23e7ba80d610b9e3853a652a,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,38,14,135,24,gemma,gemini,-1,1
+ee9dab94c1268c1a61c38692,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,55,33,84,22,gemini,gemma,1,1
+c61cabae943888918f81f212,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,19,9,97,10,gemini,gemma,1,1
+916292ce89cc3d1d8661ab4a,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,50,17,111,33,gemma,gemini,-1,1
+acc49da196b882669f38211e,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex_v5,vertex_ai,18,15,79,3,gemma,gemini,-1,1
+34ce9f97d524e62831eb6c6a,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,19,0,89,19,gemini,gemma,1,1
+71f35bd4f8b67d86c59c4f2f,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,40,26,120,14,gemini,gemma,1,1
+267f693527d8ffd5fc4b6b1c,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,67,-4,150,71,gemini,gemma,1,1
+02db9f46ffd85f56b67cc317,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex_v5,vertex_ai,68,80,148,-12,gemma,gemini,-1,1
+682dd63e0efb4470814e8ec1,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,26,16,82,10,gemma,gemini,0,0
+ee20844f6c68dd701e3b28e1,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,68,62,170,6,gemini,gemma,1,1
+8e63996c3a1c745e6c2f4de4,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,66,47,72,19,gemini,gemma,1,1
+8bc0e33dfe6d1e628047d68e,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex_v5,vertex_ai,75,26,89,49,gemini,gemma,1,1
+6741ec98fe6ea13d6239954c,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,19,27,91,-8,gemma,gemini,-1,1
+57bfb1d5fd3ff9276c8c64db,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,75,75,122,0,gemma,gemini,-1,1
+17cf48d20b68e330e6efb8de,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex_v5,vertex_ai,28,22,87,6,gemini,gemma,0,0
+ff3fd89f65b64b2717cd5c54,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,26,23,121,3,gemini,gemma,1,1
+401fe6087be3ed8bce386d32,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,55,40,156,15,gemma,gemini,-1,1
+bdd08680e6ee24b1e37835cf,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,41,10,56,31,gemini,gemma,1,1
+06ce41e063308dfc28ee78bd,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,62,39,135,23,gemini,gemma,1,1
+1832e38e6dfe6b0407eced8b,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,30,39,148,-9,gemini,gemma,1,1
+2fc93575d4f6df8beb61fc77,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,24,7,105,17,gemma,gemini,-1,1
+2d2bd6c735f5c7ffb946f518,Finance,Accounting & Financial Statement Analysis,pilot,pilot,gemini_developer_api,28,19,107,9,gemini,gemma,1,1
+4e3e17f08d8c2eeb8dd56306,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,70,0,91,70,gemini,gemma,1,1
+f67f2af5d793b4bc587d61cf,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,25,19,108,6,gemini,gemma,1,1
+d84082e8670ef63bc3dece91,Finance,International Finance & FX Hedging,pilot,pilot,gemini_developer_api,39,13,97,26,gemma,gemini,-1,1
+e614c94f6e2d3ace38786589,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,45,34,126,11,gemma,gemini,-1,1
+bceeb814d6e6634cfa395972,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,0,0,111,0,gemini,gemma,0,0
+521966e768ac964fe3dc93e4,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,83,80,88,3,gemini,gemma,0,0
+6d1a8a4016cc2e9189a96b32,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,53,0,97,53,gemini,gemma,1,1
+a2618be916a6c12c939de842,Finance,Accounting & Financial Statement Analysis,pilot,pilot,gemini_developer_api,26,25,101,1,gemma,gemini,0,0
+e9183f2de34ace49c6567d6b,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,29,54,121,-25,gemini,gemma,-1,-1
+4426caae2ebc98d166819139,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,43,38,78,5,gemini,gemma,1,1
+b108ae8a235db31678e3062a,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,5,10,83,-5,gemini,gemma,0,0
+c6eeed6a5c38902943f146b7,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,61,0,150,61,gemini,gemma,1,1
+a2bf160d08a7eb33e865532a,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,31,0,97,31,gemma,gemini,-1,1
+a4cde836ec97551626e4a3f9,Finance,Taxation & Cross-Border Structuring,pilot,pilot,gemini_developer_api,59,14,81,45,gemini,gemma,-1,-1
+cf2c9b1566f5bf497f7df83d,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,85,16,209,69,gemini,gemma,1,1
+6dee86e28e47bf31ad380cc0,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,91,27,194,64,gemini,gemma,1,1
+d5ebb041a6e5d5c75749d865,Finance,Alternative Investments & Private Markets,pilot,pilot,gemini_developer_api,16,-6,62,22,gemini,gemma,1,1
+95466d89963cf1c3e2ae5e74,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,24,18,86,6,gemini,gemma,1,1
+61a2e6de874ed80e2c480fb3,Finance,Investment Strategy & Portfolio Design,pilot,pilot,gemini_developer_api,37,44,131,-7,gemini,gemma,-1,-1
+e041edf24d630bed688783ec,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,57,33,97,24,gemini,gemma,1,1
+b0c76d8e381f2be34e06dce8,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,106,49,160,57,gemma,gemini,-1,1
+fc51d93423b768e6e49e6adc,Finance,"Financial Markets, Institutions & Macro/Policy",formal,remaining_vertex_v5,vertex_ai,36,0,94,36,gemini,gemma,1,1
+19a4b6c9436728d536efee7c,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,44,25,94,19,gemini,gemma,1,1
+fcf638bc4731627fd9f5db55,Finance,Accounting & Financial Statement Analysis,pilot,pilot,gemini_developer_api,53,0,128,53,gemini,gemma,1,1
+c6ee50e463f41bdd3828e708,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,16,5,92,11,gemma,gemini,-1,1
+7b38fece340edd280686e461,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,26,17,95,9,gemini,gemma,1,1
+68e5949ac269ce3e3174efd6,Finance,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,111,109,124,2,gemini,gemma,1,1
+f689051c438453146c1b24b7,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,16,0,95,16,gemini,gemma,1,1
+3cb8f28a6818afe29111c794,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,46,39,106,7,gemini,gemma,1,1
+48d35e06e7554057d5bdb1a6,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,-1,-2,40,1,gemma,gemini,-1,1
+b3f5971fbf847f3cd2506d6d,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,10,5,54,5,gemma,gemini,-1,1
+56c5d7b9f3b21674f58f4fdc,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,43,28,92,15,gemini,gemma,1,1
+3676117fb45c0b48ce245348,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex_v5,vertex_ai,4,40,76,-36,gemini,gemma,0,0
+34c2c0fa364bb45361871485,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,31,18,144,13,gemini,gemma,1,1
+11186e3d2bc884c22899faa8,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,13,11,69,2,gemini,gemma,0,0
+f968b68746cc374c0089e292,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,22,0,109,22,gemma,gemini,-1,1
+b08c864799e996460f727c3c,Finance,Alternative Investments & Private Markets,formal,remaining_vertex_v5,vertex_ai,34,36,160,-2,gemma,gemini,-1,1
+0b558e7b655d4d4d7ea61d95,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,34,24,127,10,gemma,gemini,1,-1
+e9ddd076558415bb6a54b75e,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,45,29,103,16,gemma,gemini,-1,1
+c9ffbf37fd86247b65d0157c,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,55,43,108,12,gemini,gemma,1,1
+dd745c571fcfbfcdbf686923,Finance,Accounting & Financial Statement Analysis,pilot,pilot,gemini_developer_api,66,46,73,20,gemma,gemini,0,0
+74fc341eeeb5a83d66c61299,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,71,60,110,11,gemini,gemma,0,0
+92ccd921a4665831e6f81ba9,Finance,"Wealth Management, Financial Planning & Advice",formal,remaining_vertex_v5,vertex_ai,42,40,120,2,gemini,gemma,1,1
+6871b13540e5d6ad7b555e4d,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,-1,-12,81,11,gemma,gemini,-1,1
+586ceedc44f1a6399723ace6,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,60,43,86,17,gemma,gemini,-1,1
+4b1455d50ef76dd6a55b678e,Finance,Corporate Finance,formal,remaining_vertex_v5,vertex_ai,35,0,108,35,gemini,gemma,1,1
+89da29ce93241668cb1da6e1,Finance,Investment Strategy & Portfolio Design,formal,remaining_vertex_v5,vertex_ai,0,0,113,0,gemma,gemini,-1,1
+ab5d5685b57d60f47e4e0d51,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,52,64,142,-12,gemma,gemini,-1,1
+b14d78d6a5e4e16b9750d555,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,17,9,112,8,gemma,gemini,-1,1
+d1b5a68155d40a77d5b6ee45,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,21,0,87,21,gemini,gemma,1,1
+f1b5972fd3564f6cdf6bc837,Finance,Risk Management & Stress Testing,formal,remaining_vertex_v5,vertex_ai,21,21,91,0,gemini,gemma,1,1
+21b8611ca4c82a6a22369ed9,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,74,34,108,40,gemini,gemma,-1,-1
+be2b45556484de70175ad56d,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,14,19,104,-5,gemini,gemma,1,1
+70666a55b21ddb48de74e555,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,32,32,73,0,gemma,gemini,-1,1
+4924c9a358e16f7de6ce386c,Finance,Corporate Finance,pilot,pilot,gemini_developer_api,101,0,132,101,gemini,gemma,1,1
+5d4be1b0d29585ea5d546776,Finance,"Market Microstructure, Trading & Liquidity",formal,remaining_vertex_v5,vertex_ai,56,25,113,31,gemini,gemma,1,1
+bd7e6a67fb50dd154e245585,Finance,"Regulation, Compliance & Ethics",formal,remaining_vertex_v5,vertex_ai,70,49,136,21,gemini,gemma,1,1
+cbc8ea215de964366819a192,Finance,Accounting & Financial Statement Analysis,formal,remaining_vertex_v5,vertex_ai,68,0,144,68,gemma,gemini,-1,1
+16d740d6d4b95ab875055e5e,Finance,International Finance & FX Hedging,formal,remaining_vertex_v5,vertex_ai,0,24,155,-24,gemma,gemini,-1,1
+be4166575d5edbd49a551078,Finance,Derivatives & Structured Products,formal,remaining_vertex_v5,vertex_ai,94,57,160,37,gemini,gemma,1,1
+e6d074eb6486a518673769d3,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,36,16,71,20,gemini,gemma,-1,-1
+cff52075167f58bef7e3bef6,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,72,17,103,55,gemma,gemini,-1,1
+6006d849e6366ea0734578bd,Legal,Corporate & Transactional Law,pilot,pilot,gemini_developer_api,31,30,67,1,gemini,gemma,1,1
+2c77946d31c28324628b81b0,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,40,20,173,20,gemini,gemma,1,1
+64b4b6106440e3988775c648,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,4,-5,69,9,gemini,gemma,1,1
+c3a81b924d8716c22c8263b7,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,40,15,107,25,gemini,gemma,1,1
+26706fef57c158ffbe5b5ae7,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,86,73,125,13,gemini,gemma,1,1
+b742b6644200543987871c86,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,66,78,87,-12,gemma,gemini,-1,1
+b10dce365bd8bb381e90c8f6,Legal,Real Estate & Property Law,pilot,pilot,gemini_developer_api,39,39,55,0,gemma,gemini,-1,1
+d0c515180c6ebf9b3b886d3e,Legal,Constitutional & Civil Rights Law,formal,remaining_vertex_v5,vertex_ai,51,21,66,30,gemini,gemma,1,1
+813beed6c9db30e886bf05c1,Legal,"Legal Ethics, Compliance & Risk Management",formal,remaining_vertex_v5,vertex_ai,63,55,126,8,gemma,gemini,-1,1
+bbc761434564eb9886704086,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,68,29,81,39,gemma,gemini,-1,1
+fcd7b96d0cd60b13885e1fbe,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,75,65,91,10,gemini,gemma,0,0
+6b48734761049c880644517b,Legal,Family Law,formal,remaining_vertex_v5,vertex_ai,21,7,62,14,gemma,gemini,-1,1
+e0680d98f1e1d0b3c8b5bc60,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,52,64,88,-12,gemini,gemma,0,0
+c6910cdf68be125db3b808e0,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,54,56,72,-2,gemma,gemini,0,0
+57673c40701886344489b61b,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,49,18,140,31,gemma,gemini,-1,1
+38f18bee56c01608930dbcdb,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,65,48,83,17,gemini,gemma,0,0
+1e5edc86d0b953cf1080bb68,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,30,35,109,-5,gemini,gemma,0,0
+8dc306cf69b8b078501e1ebd,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,48,41,91,7,gemini,gemma,0,0
+8efb643c8b0dbec56198c0d1,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,86,88,147,-2,gemini,gemma,0,0
+d9ebfc0ed68819340c8b165b,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,35,0,70,35,gemma,gemini,-1,1
+62fc89e89ee6a81ba15ad6ee,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,24,24,73,0,gemini,gemma,0,0
+e6ae4612afa6b891ee9d58ec,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,56,44,75,12,gemini,gemma,0,0
+6ce1fc0d8e0895bd1580b6b3,Legal,Family Law,formal,remaining_vertex_v5,vertex_ai,64,56,99,8,gemma,gemini,-1,1
+72fee9988be6ee1aaa5cd661,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,44,44,74,0,gemini,gemma,0,0
+49b1e80d6bc3d8be06f15ce8,Legal,International Law & Trade,formal,remaining_vertex_v5,vertex_ai,40,40,75,0,gemini,gemma,0,0
+b31e0b841ddbd6e80cf89c56,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,38,47,87,-9,gemma,gemini,0,0
+b061d31cbf9b852dc8e086e8,Legal,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,36,41,82,-5,gemma,gemini,-1,1
+59c03cbdb8e18e71806bd2f6,Legal,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,67,54,91,13,gemini,gemma,0,0
+0135df66ebfd81b0c83c8eb9,Legal,"Legal Ethics, Compliance & Risk Management",formal,remaining_vertex_v5,vertex_ai,43,25,70,18,gemma,gemini,-1,1
+aeb8e6fea921ed58a9966c1e,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,-10,-10,77,0,gemini,gemma,1,1
+69b8de1ef446cb1080d58b3c,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,40,37,50,3,gemma,gemini,-1,1
+3404664b7048e68c9b576681,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,31,23,51,8,gemma,gemini,-1,1
+4b568704847004b1c6659738,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,32,37,76,-5,gemini,gemma,0,0
+c76744b61b00304568849787,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,88,69,135,19,gemma,gemini,-1,1
+c8106836cb2de981da0ebbf5,Legal,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,55,53,92,2,gemma,gemini,-1,1
+c6b180e9fd5d881ced263bb0,Legal,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,85,74,91,11,gemma,gemini,-1,1
+5637c90446781088b46b4087,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,61,58,122,3,gemma,gemini,-1,1
+61f3c5e97d6880ebb01dfcbb,Legal,Family Law,pilot,pilot,gemini_developer_api,41,33,94,8,gemma,gemini,-1,1
+c6b84358a18bedc9bdf1e600,Legal,International Law & Trade,formal,remaining_vertex_v5,vertex_ai,38,49,99,-11,gemma,gemini,-1,1
+566a1b0806389774b84c4704,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,25,18,32,7,gemma,gemini,0,0
+0f1eb0b1c8b6875d3f6ce99d,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,70,66,142,4,gemma,gemini,-1,1
+ecb1dc508d60f26eb818933b,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,50,54,88,-4,gemini,gemma,1,1
+bb378f13d1e0bdc689560ec8,Legal,Real Estate & Property Law,formal,remaining_vertex_v5,vertex_ai,63,71,104,-8,gemma,gemini,-1,1
+94860b807c6184b675416347,Legal,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,40,13,52,27,gemma,gemini,-1,1
+60748e45b741697b68084c63,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,55,63,92,-8,gemma,gemini,-1,1
+1262b3c3b1c2934d78267808,Legal,"Legal Ethics, Compliance & Risk Management",formal,remaining_vertex_v5,vertex_ai,42,21,57,21,gemini,gemma,1,1
+0485066bb79371937c484648,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,37,20,93,17,gemma,gemini,-1,1
+b0e476043964bc5878706814,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,46,30,52,16,gemini,gemma,1,1
+88707440664b79c6b4448135,Legal,Constitutional & Civil Rights Law,formal,remaining_vertex_v5,vertex_ai,45,54,72,-9,gemini,gemma,1,1
+fb6f178db4eec6b5980c10d3,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,40,40,67,0,gemini,gemma,0,0
+64b7436190c844675540878b,Legal,Constitutional & Civil Rights Law,formal,remaining_vertex_v5,vertex_ai,13,-1,59,14,gemma,gemini,-1,1
+c645fb689478703803741b64,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,40,23,74,17,gemini,gemma,1,1
+a16c66aeee819ae2b6e4d896,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,72,74,114,-2,gemma,gemini,-1,1
+69aee165d6c8812aeea9eafb,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,35,35,70,0,gemini,gemma,0,0
+4301d0be8bc8fe16cb968f5d,Legal,International Law & Trade,pilot,pilot,gemini_developer_api,14,15,79,-1,gemini,gemma,1,1
+085f13e66cbcde891b8b3d10,Legal,Labor & Employment Law,pilot,pilot,gemini_developer_api,27,55,117,-28,gemini,gemma,0,0
+e90851836c38bbfc10b1de6d,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,23,14,78,9,gemini,gemma,1,1
+d50eb06fe1311cbb86c89e8d,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,59,22,76,37,gemma,gemini,-1,1
+2b0d9dc8836c5eb01e81f61b,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,69,71,134,-2,gemini,gemma,1,1
+bfe0c891d8be6185631c0dbc,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,14,14,77,0,gemini,gemma,0,0
+cfd09dbe81b081661385becb,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,29,15,55,14,gemma,gemini,-1,1
+ed669ce12eb6ae31ae2a8689,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,29,22,71,7,gemini,gemma,1,1
+01088df9c18eb0d366b5cefb,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,43,37,72,6,gemma,gemini,-1,1
+c9bc8807fdde6bc1f1e603b5,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,46,39,121,7,gemini,gemma,0,0
+83b7fe80ceb9016d16b35dcf,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,62,26,131,36,gemma,gemini,-1,1
+eb1963c8556cdebf83b100d8,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,30,2,105,28,gemini,gemma,1,1
+0e3db6b16bc8ed31c90358f8,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,22,19,51,3,gemini,gemma,0,0
+1b7eaf318086efbd6cb90c5d,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,58,37,84,21,gemma,gemini,-1,1
+6eaa8e689462e161dec99abe,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,81,54,116,27,gemini,gemma,1,1
+cb8468901e2ebd1fd56380bc,Legal,"Legal Ethics, Compliance & Risk Management",formal,remaining_vertex_v5,vertex_ai,55,55,89,0,gemma,gemini,-1,1
+b016810913c8df5eb6e0d8cb,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,23,15,59,8,gemini,gemma,0,0
+3008889767b4fc764b456410,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,55,57,97,-2,gemini,gemma,-1,-1
+74b8cb40073976c641485860,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,20,7,57,13,gemma,gemini,-1,1
+cc1b61b0db965fd0e815e838,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,55,66,128,-11,gemini,gemma,1,1
+81c953db8fb93cb800d6e6e1,Legal,Real Estate & Property Law,formal,remaining_vertex_v5,vertex_ai,45,54,121,-9,gemini,gemma,1,1
+68fce91b6eb30d1c48b03d58,Legal,"Legal Ethics, Compliance & Risk Management",formal,remaining_vertex_v5,vertex_ai,34,19,95,15,gemma,gemini,-1,1
+65f8e16192b3ecd88500cbbd,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,48,41,89,7,gemma,gemini,-1,1
+ced39b8bf8601b16c5e0ed08,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,37,37,104,0,gemini,gemma,1,1
+106c8befbc35d650d181be89,Legal,Family Law,formal,remaining_vertex_v5,vertex_ai,28,38,53,-10,gemini,gemma,0,0
+317328a83d8426b22e79c61c,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,-14,26,97,-40,gemma,gemini,-1,1
+34f7b759404648661086c8b6,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,66,56,107,10,gemini,gemma,1,1
+b67b684930564c8f40471846,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,85,63,111,22,gemini,gemma,1,1
+501440896678bfb34627c648,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,78,35,126,43,gemma,gemini,-1,1
+744b4871453882c79b666070,Legal,Real Estate & Property Law,formal,remaining_vertex_v5,vertex_ai,53,33,76,20,gemma,gemini,-1,1
+6474b846287650b14890c537,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,0,0,84,0,gemma,gemini,-1,1
+66849580b472c84e371b4760,Legal,"Legal Ethics, Compliance & Risk Management",formal,remaining_vertex_v5,vertex_ai,46,27,95,19,gemma,gemini,-1,1
+b0684b149865f74f4c876603,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,91,58,121,33,gemini,gemma,1,1
+b96045743876f0484816cb6a,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,89,91,109,-2,gemma,gemini,-1,1
+140fc3465686eb948b677408,Legal,Litigation & Dispute Resolution,pilot,pilot,gemini_developer_api,70,44,108,26,gemini,gemma,1,1
+38cb884735764b0640146957,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,49,22,73,27,gemini,gemma,-1,-1
+43878147560438966b4307cb,Legal,"Legal Ethics, Compliance & Risk Management",formal,remaining_vertex_v5,vertex_ai,53,29,74,24,gemini,gemma,0,0
+68856974b701bc40386274f4,Legal,"Legal Ethics, Compliance & Risk Management",formal,remaining_vertex_v5,vertex_ai,59,70,141,-11,gemini,gemma,1,1
+8b21aa8cd76c12649328c723,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,82,62,122,20,gemma,gemini,-1,1
+432cb7a8d1c618290622d387,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,43,0,88,43,gemma,gemini,-1,1
+388c18602b496772232b16dc,Legal,"Legal Ethics, Compliance & Risk Management",pilot,pilot,gemini_developer_api,20,11,45,9,gemini,gemma,1,1
+69487261c9b2320d173c28b8,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,89,32,98,57,gemma,gemini,-1,1
+1b6498a81d8d3426723c2c27,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,49,19,110,30,gemini,gemma,1,1
+c4c1d22886abb10987376232,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,54,49,145,5,gemma,gemini,0,0
+2823c8b62d29778d61ca4136,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,51,46,113,5,gemma,gemini,-1,1
+bd77280632c213b429cd8168,Legal,Constitutional & Civil Rights Law,formal,remaining_vertex_v5,vertex_ai,35,36,80,-1,gemini,gemma,-1,-1
+2aa6b3a20e7358163d83e5b0,Legal,Real Estate & Property Law,formal,remaining_vertex_v5,vertex_ai,84,84,163,0,gemma,gemini,0,0
+7dc1a16c388b69e2223b2487,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,21,13,49,8,gemini,gemma,0,0
+2cb8166ae596cef2ce707321,Legal,Real Estate & Property Law,pilot,pilot,gemini_developer_api,51,35,96,16,gemini,gemma,-1,-1
+e75bec55f1d72f6fee867fb0,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,34,28,152,6,gemma,gemini,-1,1
+9dd783321ba7d28c2126c684,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,81,50,127,31,gemini,gemma,1,1
+ec86a6a91b6e88e41d9a2e6e,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,19,0,42,19,gemini,gemma,-1,-1
+6698eef0d811b3d20b53bc8c,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,47,17,140,30,gemini,gemma,0,0
+82f6f5d97df37f3cbc5ba614,Legal,International Law & Trade,formal,remaining_vertex_v5,vertex_ai,39,39,100,0,gemini,gemma,0,0
+a61e8e1e64682ead99bc6eaa,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,-10,-7,55,-3,gemini,gemma,1,1
+a018beb363586725a0ed322a,Legal,Family Law,formal,remaining_vertex_v5,vertex_ai,52,-18,52,70,gemini,gemma,-1,-1
+aeb383a25067b8edab603281,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,21,-8,60,29,gemini,gemma,1,1
+7ba586bea5228e36d3a10360,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,4,-11,59,15,gemma,gemini,-1,1
+06fdd4fbc27f71c3850f695b,Legal,Real Estate & Property Law,formal,remaining_vertex_v5,vertex_ai,30,36,72,-6,gemma,gemini,-1,1
+05cf8631edb00889cb6b1dce,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,30,20,43,10,gemma,gemini,-1,1
+68aaae0ec299bd861e16efe6,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,91,59,117,32,gemma,gemini,-1,1
+383db25ffb4d767c69ff1c5b,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,29,27,90,2,gemini,gemma,0,0
+faa1d66c69e91b52eaee86e8,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,35,30,104,5,gemini,gemma,0,0
+10cc681fb3e45868bdb9d10e,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,51,35,150,16,gemma,gemini,-1,1
+db03ac0e85328667b3a52e1a,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,107,107,163,0,gemini,gemma,1,1
+6467088a4977b61c4840b353,Legal,International Law & Trade,formal,remaining_vertex_v5,vertex_ai,41,29,70,12,gemma,gemini,-1,1
+42d8cf3bf6793fc5df6b7b15,Legal,Real Estate & Property Law,formal,remaining_vertex_v5,vertex_ai,55,0,119,55,gemini,gemma,-1,-1
+78012abec329cec31fe67f66,Legal,"Legal Ethics, Compliance & Risk Management",formal,remaining_vertex_v5,vertex_ai,33,30,87,3,gemini,gemma,1,1
+048bc494b360641675783c78,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,12,13,73,-1,gemini,gemma,-1,-1
+8584710634c034664278bb79,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,56,38,84,18,gemma,gemini,-1,1
+d0cf5809ecb76f151d36eb8b,Legal,Real Estate & Property Law,formal,remaining_vertex_v5,vertex_ai,15,6,69,9,gemma,gemini,-1,1
+0874968470b61980cb364457,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,45,19,100,26,gemini,gemma,-1,-1
+61cd386fe5e01d8bb98b0cc2,Legal,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,39,0,82,39,gemini,gemma,1,1
+98cf5b480eb6d10b3d1e80c6,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,27,56,158,-29,gemma,gemini,0,0
+d0c38defbeb8618c9006591b,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,34,19,73,15,gemma,gemini,-1,1
+08ed7b0f157fce656e52f7bf,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,72,65,95,7,gemini,gemma,1,1
+d86b28816f0310cebc2d5e9b,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,33,5,52,28,gemini,gemma,1,1
+d28cc23821792674386b113b,Legal,International Law & Trade,formal,remaining_vertex_v5,vertex_ai,53,45,94,8,gemini,gemma,0,0
+f80e6bdc186df0b151cb9e83,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,16,8,82,8,gemini,gemma,1,1
+bc875d0f1b036febd9e1c668,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,38,39,92,-1,gemini,gemma,1,1
+b6d744940331c8875646708b,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,13,12,88,1,gemini,gemma,0,0
+4c3b1760946b48b457006788,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,18,18,65,0,gemini,gemma,1,1
+806eeb3cf1789b108fbcdd65,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,32,-1,73,33,gemma,gemini,-1,1
+224bcf8667d3ff5b1f59cbd7,Legal,Real Estate & Property Law,formal,remaining_vertex_v5,vertex_ai,-3,-7,77,4,gemini,gemma,1,1
+f7c2b6e164e103cc7206a98e,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,29,33,76,-4,gemini,gemma,1,1
+467836656d7ee013a449db86,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,63,61,114,2,gemma,gemini,-1,1
+2637ef1662c1c68be7c09a1e,Legal,Real Estate & Property Law,formal,remaining_vertex_v5,vertex_ai,46,36,100,10,gemini,gemma,1,1
+227b0ec7a68a61ec91c61e3f,Legal,Family Law,formal,remaining_vertex_v5,vertex_ai,5,5,52,0,gemma,gemini,0,0
+a7c4e01e62ec667bf2893c11,Legal,International Law & Trade,formal,remaining_vertex_v5,vertex_ai,43,52,129,-9,gemma,gemini,-1,1
+eb8acfc2c6e616c2013e9772,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,42,33,81,9,gemma,gemini,-1,1
+3cfd7a6789b5d15bf642f8cf,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,11,8,75,3,gemma,gemini,-1,1
+febe7ec850f76f152a1f756b,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,77,-2,77,79,gemma,gemini,-1,1
+ed9b347754368e61d6686a06,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,33,38,53,-5,gemini,gemma,0,0
+6e5b5e1277b8fef67ffc035e,Legal,Real Estate & Property Law,formal,remaining_vertex_v5,vertex_ai,32,30,83,2,gemini,gemma,1,1
+be4a66740386933d6e760d58,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,33,30,44,3,gemma,gemini,-1,1
+587ee1e0c74fb575be626fff,Legal,Real Estate & Property Law,formal,remaining_vertex_v5,vertex_ai,39,54,84,-15,gemma,gemini,-1,1
+d2bc628da42129c63871c387,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,66,39,123,27,gemma,gemini,-1,1
+b5f2128c670fff76e575efeb,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,74,22,91,52,gemma,gemini,-1,1
+75e2f1bf65e69fc5fb7b708e,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,58,39,92,19,gemma,gemini,-1,1
+f7c16fffbe08be27e655f575,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,55,55,78,0,gemma,gemini,-1,1
+3b9862c18de212c8427673ab,Legal,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,68,76,111,-8,gemma,gemini,-1,1
+dae9b12a8e062196ce8e6ae6,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,90,42,169,48,gemini,gemma,1,1
+6cf82e8682911dc724ba2733,Legal,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,34,54,117,-20,gemma,gemini,-1,1
+98b5fc3f24d17fbffbc657d6,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,34,25,85,9,gemini,gemma,1,1
+b6127d870dc1f54f5f3c6f9b,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,79,55,113,24,gemma,gemini,-1,1
+97bdd3568fc4cf1378f562fb,Legal,Constitutional & Civil Rights Law,formal,remaining_vertex_v5,vertex_ai,58,16,150,42,gemma,gemini,-1,1
+7bbd2812823c6739e618c240,Legal,International Law & Trade,formal,remaining_vertex_v5,vertex_ai,54,93,166,-39,gemini,gemma,0,0
+6ba6ee69e8e893d12ae168ca,Legal,Real Estate & Property Law,formal,remaining_vertex_v5,vertex_ai,39,27,78,12,gemini,gemma,0,0
+439c72782c6da8b292136c81,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,83,67,132,16,gemma,gemini,-1,1
+08a37567beba3eead8221603,Legal,International Law & Trade,formal,remaining_vertex_v5,vertex_ai,34,20,80,14,gemma,gemini,-1,1
+64750c9408847717b468363b,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,101,9,204,92,gemini,gemma,-1,-1
+2591b285697fcfd764cbf3df,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,36,44,93,-8,gemini,gemma,0,0
+4b8004b681706984433657c7,Legal,"Legal Ethics, Compliance & Risk Management",formal,remaining_vertex_v5,vertex_ai,56,36,122,20,gemma,gemini,-1,1
+281eb16e68de6a6eae9c0a9a,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,48,30,141,18,gemma,gemini,-1,1
+7edfc10486e863b8ead400e2,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,84,0,109,84,gemma,gemini,-1,1
+88a161669a2eefe6e19decab,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,55,26,189,29,gemini,gemma,0,0
+71965fcbf5c7d24dfb634bf8,Legal,Real Estate & Property Law,formal,remaining_vertex_v5,vertex_ai,33,-7,105,40,gemini,gemma,-1,-1
+fd5b7328f6f4c591ccd7f6b1,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,0,0,124,0,gemini,gemma,1,1
+d989b4186f5fcb752ffdc673,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,68,46,169,22,gemma,gemini,-1,1
+fffd4fb113265c7bc7d6d985,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,54,38,151,16,gemma,gemini,-1,1
+3827b1cfbf56794d7f56f2cd,Legal,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,39,22,128,17,gemini,gemma,1,1
+b86672703103beada3ae5862,Legal,Real Estate & Property Law,formal,remaining_vertex_v5,vertex_ai,82,42,152,40,gemini,gemma,1,1
+9bd8a64ee16b186caeea96e2,Legal,International Law & Trade,formal,remaining_vertex_v5,vertex_ai,92,77,157,15,gemma,gemini,-1,1
+0e0f08248e84b7dbd3e61ce6,Legal,International Law & Trade,formal,remaining_vertex_v5,vertex_ai,95,53,193,42,gemma,gemini,-1,1
+8840e9614e0eed87fdb360c2,Legal,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,61,65,141,-4,gemma,gemini,-1,1
+84cbd37837ede068efe21206,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,29,1,57,28,gemma,gemini,-1,1
+d78d6f1bdc3e8e0463820eef,Legal,Litigation & Dispute Resolution,pilot,pilot,gemini_developer_api,87,58,164,29,gemma,gemini,-1,1
+0e38ec84e68e6032f7dd1be0,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,49,22,132,27,gemini,gemma,1,1
+7e56d48dad0e7ac5551e465b,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,28,14,99,14,gemma,gemini,-1,1
+b5d5a5678a1460d78d4d5e5e,Legal,Corporate & Transactional Law,pilot,pilot,gemini_developer_api,9,14,104,-5,gemma,gemini,-1,1
+c36f4d6e0be08172eee87d38,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,16,22,81,-6,gemma,gemini,-1,1
+7cf76028bd33018edd8e4ee6,Legal,"Legal Ethics, Compliance & Risk Management",pilot,pilot,gemini_developer_api,48,27,75,21,gemma,gemini,-1,1
+284887bdfe61e633b0eedc0e,Legal,Real Estate & Property Law,formal,remaining_vertex_v5,vertex_ai,58,46,166,12,gemini,gemma,0,0
+f6deb25ed638ec4317e80f80,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,79,91,200,-12,gemini,gemma,0,0
+4d130d8e67fe7e368e82c08b,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,44,44,162,0,gemma,gemini,-1,1
+2fe6876cbe4d04803e08d10e,Legal,Real Estate & Property Law,formal,remaining_vertex_v5,vertex_ai,15,27,101,-12,gemini,gemma,0,0
+865ff533ab7f420418386662,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,23,0,132,23,gemma,gemini,-1,1
+46e2d9ed0c31680873efd8eb,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,33,47,120,-14,gemini,gemma,-1,-1
+8ee076813e03e46cb2de8fd9,Legal,International Law & Trade,formal,remaining_vertex_v5,vertex_ai,41,31,100,10,gemini,gemma,1,1
+044b3653876b1687e90c7448,Legal,International Law & Trade,formal,remaining_vertex_v5,vertex_ai,48,42,106,6,gemini,gemma,1,1
+a281f86f6564b3034713f862,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,7,0,126,7,gemma,gemini,-1,1
+2088743f842f6f36423b6156,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,19,14,79,5,gemma,gemini,-1,1
+1c6172a292d883c8524b367c,Legal,Real Estate & Property Law,formal,remaining_vertex_v5,vertex_ai,42,21,173,21,gemma,gemini,-1,1
+b16a8e9108fb1c35eb0cdd86,Legal,Constitutional & Civil Rights Law,formal,remaining_vertex_v5,vertex_ai,33,33,82,0,gemini,gemma,0,0
+8270353613b84f6f4246684f,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,0,9,100,-9,gemini,gemma,-1,-1
+bb55ffb27c785feefae10676,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,101,101,146,0,gemma,gemini,-1,1
+ae41ba886e19c26d6e9a6ee2,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,65,46,168,19,gemma,gemini,-1,1
+b136ed2ea26ec9e881e6a6a9,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,15,40,189,-25,gemini,gemma,-1,-1
+268f853f638246b173640f34,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,28,35,110,-7,gemini,gemma,-1,-1
+ea16a868e1d96ecba9d6e12e,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,52,26,131,26,gemma,gemini,-1,1
+ef05ef16bfcfe7f627576b85,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,23,49,124,-26,gemma,gemini,-1,1
+be65fef10c5e862ab477f75f,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,70,33,194,37,gemma,gemini,-1,1
+6b85a00d2e273816b8a3a3e8,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,35,0,85,35,gemma,gemini,-1,1
+eae621638035d24850a7abb3,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,52,25,117,27,gemma,gemini,-1,1
+b030a67225e865a7d31aeb83,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,69,74,119,-5,gemma,gemini,-1,1
+d57796c394fffc13bfdb8256,Legal,International Law & Trade,pilot,pilot,gemini_developer_api,76,44,86,32,gemma,gemini,-1,1
+a70285b313b0a8626dfee3a8,Legal,"Legal Ethics, Compliance & Risk Management",formal,remaining_vertex_v5,vertex_ai,93,78,133,15,gemma,gemini,-1,1
+6f3f8c74d25fb1290c67db5f,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,49,49,78,0,gemini,gemma,-1,-1
+5a0683638ee2b036ad7b3a12,Legal,"Legal Ethics, Compliance & Risk Management",formal,remaining_vertex_v5,vertex_ai,27,13,87,14,gemini,gemma,1,1
+126ab3aaee3ad6386207850b,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,9,9,81,0,gemini,gemma,1,1
+967ddb8fc1fb63452f55fc37,Legal,"Legal Ethics, Compliance & Risk Management",formal,remaining_vertex_v5,vertex_ai,35,21,97,14,gemini,gemma,1,1
+b5642db7ff7f83c75cdf9691,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,6,4,83,2,gemma,gemini,-1,1
+73df866128614f0426f5b338,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,25,0,135,25,gemini,gemma,1,1
+8c79f9f6bfc63d52574d5b1f,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,46,30,96,16,gemma,gemini,-1,1
+1b927d653997ffbfd4c65fc8,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,54,74,122,-20,gemini,gemma,1,1
+f56c7a3fdf2bc6d15b48597f,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,79,23,217,56,gemini,gemma,-1,-1
+fbc6dbf54bf5687f27f93d1f,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,32,12,77,20,gemini,gemma,1,1
+57dfb9307cf8f31c65d26bf4,Legal,International Law & Trade,formal,remaining_vertex_v5,vertex_ai,32,25,85,7,gemma,gemini,-1,1
+710dfb8fd3fb9c452657fe6c,Legal,"Legal Ethics, Compliance & Risk Management",formal,remaining_vertex_v5,vertex_ai,30,23,74,7,gemini,gemma,1,1
+f0ffcd49fc7b6b518267df35,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,54,50,84,4,gemini,gemma,1,1
+255bbd79a1fff3df487c6c64,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,34,24,78,10,gemma,gemini,-1,1
+ff67c165fbd19bc34f8d2157,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,73,45,137,28,gemma,gemini,-1,1
+7bff05896d15ffd127c364cb,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,42,34,141,8,gemma,gemini,-1,1
+4360d76bf7f2b8dcc5bff195,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,61,38,107,23,gemini,gemma,-1,-1
+f757b12c25fd668c9f3bcd4f,Legal,Real Estate & Property Law,pilot,pilot,gemini_developer_api,54,50,90,4,gemini,gemma,-1,-1
+4bfbd26a7dc1398c2675fff5,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,60,49,100,11,gemini,gemma,1,1
+65627f8cdbd8c4597f1bff37,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,47,34,67,13,gemini,gemma,1,1
+d61354fc68bcf51b7f279dfc,Legal,International Law & Trade,formal,remaining_vertex_v5,vertex_ai,37,20,108,17,gemini,gemma,0,0
+278e34dffbf556cb71cdfb96,Legal,Criminal Law,pilot,pilot,gemini_developer_api,96,61,155,35,gemini,gemma,-1,-1
+941f6cfdb5cb7387bf2f86d5,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,75,85,112,-10,gemini,gemma,1,1
+689a1d29ec1eae6be6e8a6e1,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,58,8,137,50,gemini,gemma,1,1
+85c1e1e69a2eabd96eea2686,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,62,56,123,6,gemini,gemma,0,0
+d126617827c3c21b3b219848,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,71,33,159,38,gemini,gemma,-1,-1
+318f92b38d6194c262c8a727,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,30,14,87,16,gemma,gemini,-1,1
+79661c4bd1227828ac2b833d,Legal,Regulatory & Administrative Law,formal,remaining_vertex_v5,vertex_ai,0,0,119,0,gemini,gemma,-1,-1
+48b19580443f6c676867b014,Legal,Criminal Law,formal,remaining_vertex_v5,vertex_ai,62,50,108,12,gemma,gemini,-1,1
+68347b640c087b966844f159,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,96,74,184,22,gemma,gemini,-1,1
+dbb6c3182311826740228c97,Legal,International Law & Trade,formal,remaining_vertex_v5,vertex_ai,32,9,113,23,gemma,gemini,0,0
+d8c66b2aa1e6ee99633e1a8e,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,46,55,108,-9,gemini,gemma,1,1
+9ae8c19b32eda6ea8e6e1966,Legal,Real Estate & Property Law,formal,remaining_vertex_v5,vertex_ai,65,45,89,20,gemma,gemini,0,0
+ae66ede9e62639ce4aa118b8,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,44,43,88,1,gemma,gemini,-1,1
+11ae6a9e8be6686ae3d269ce,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,42,16,90,26,gemini,gemma,1,1
+9ae6166598beaaef8de2cbe1,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,55,35,109,20,gemma,gemini,-1,1
+19c92846ae16dbac6a86eeee,Legal,International Law & Trade,formal,remaining_vertex_v5,vertex_ai,69,54,161,15,gemma,gemini,-1,1
+0b5d54ce56ae81dd77ad5465,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,64,42,99,22,gemini,gemma,1,1
+551badd04b77ad85e346e655,Legal,International Law & Trade,pilot,pilot,gemini_developer_api,43,18,120,25,gemma,gemini,-1,1
+aede5d450517d7b7f465586a,Legal,"Legal Ethics, Compliance & Risk Management",pilot,pilot,gemini_developer_api,85,10,187,75,gemma,gemini,-1,1
+d48567551bb5ea45ddb6e057,Legal,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,47,34,154,13,gemini,gemma,1,1
+b5a55167ee05445dbd5670d8,Legal,Taxation & Cross-Border Structuring,formal,remaining_vertex_v5,vertex_ai,34,44,101,-10,gemma,gemini,-1,1
+864113268f6352f48346f0b7,Legal,"Legal Ethics, Compliance & Risk Management",formal,remaining_vertex_v5,vertex_ai,62,36,142,26,gemma,gemini,-1,1
+6e81c82a72d128296337c4b7,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,30,26,156,4,gemma,gemini,-1,1
+6e8357cb3912426a88217d2c,Legal,International Law & Trade,formal,remaining_vertex_v5,vertex_ai,21,5,120,16,gemini,gemma,1,1
+b2766b950c46187314848047,Legal,Labor & Employment Law,pilot,pilot,gemini_developer_api,99,87,162,12,gemma,gemini,-1,1
+63b47c476468b8170950814e,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,65,27,228,38,gemma,gemini,-1,1
+20e6ad388eaae1b61e6e99c6,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,42,48,119,-6,gemini,gemma,0,0
+b616ea16a99e28a3cde568ee,Legal,Labor & Employment Law,formal,remaining_vertex_v5,vertex_ai,33,30,92,3,gemma,gemini,-1,1
+8eeebd5d4515765d5760a4ae,Legal,Real Estate & Property Law,pilot,pilot,gemini_developer_api,85,64,141,21,gemini,gemma,1,1
+e9f8bee81e6daa2656a1ed9c,Legal,Litigation & Dispute Resolution,formal,remaining_vertex_v5,vertex_ai,74,39,110,35,gemma,gemini,-1,1
+7b801b44798c641054636857,Legal,Intellectual Property (IP) Law,formal,remaining_vertex_v5,vertex_ai,46,0,200,46,gemma,gemini,-1,1
+6408484c09656b707748b013,Legal,Corporate & Transactional Law,formal,remaining_vertex_v5,vertex_ai,67,62,107,5,gemma,gemini,-1,1

@@ -1,0 +1,45 @@
+{
+  "data": "/Volumes/blablabla/计算机项目课/latest experiment/dataset/PRBench_602_v1/data 2/PRBench_602_PC50_varstd.csv",
+  "n": [
+    50,
+    100,
+    150
+  ],
+  "runs": 200,
+  "seed_start": 42,
+  "test_size": 121,
+  "methods": [
+    "Fused",
+    "R-learner",
+    "DR-learner",
+    "Random"
+  ],
+  "fusion_level": "final GL routing predictions",
+  "fusion_rule": "RBF_weight=1/(1+(n_gs/250)^2); GS_weight=1-RBF_weight",
+  "rbf_pseudo_GL": "predicted PB + RBF residual(features,predicted PB)",
+  "gs_method": "fit_improved(features,predicted PB -> GL), three-fold GS CV",
+  "aggregation": "mean per-seed raw GL gain AUC vs shared Random(seed+1000003), fixed quotas .20-.80",
+  "rbf_parameters_by_n": {
+    "50": {
+      "alpha": 1.0,
+      "gamma": 0.01201852
+    },
+    "100": {
+      "alpha": 0.41412873,
+      "gamma": 0.01
+    },
+    "150": {
+      "alpha": 0.3,
+      "gamma": 0.01
+    }
+  },
+  "sources": {
+    "/Volumes/blablabla/计算机项目课/latest experiment/code/run_fusion_comparison.py": "1cbf8ba2cf64bb797c72e8874b0f941a4de2de6df495f824752134b624966fdf",
+    "/Volumes/blablabla/计算机项目课/latest experiment/code/run_routing_comparison.py": "4438f5209a25000013f76e0a3d26fffc4d55b52cb48f68f0e580ceacb0610358",
+    "/Volumes/blablabla/计算机项目课/latest experiment/code/improved_pb_mlp.py": "33189cd5aa6c26219db6baeb21adb9c975061bf11fa3c67f8e562b709af1efbe",
+    "/Volumes/blablabla/计算机项目课/latest experiment/code/pb_predictor.py": "fd17c74323d995023c2efea760538f44202ea3a7adf523c13b9fe0b946668245",
+    "/Volumes/blablabla/计算机项目课/latest experiment/code/PC50_varstd_RF_100G.py": "ad92dd048eaab1d0714a19ee95620e73a7b63aef58c8c02346cbf1d026b6e675",
+    "/Volumes/blablabla/计算机项目课/latest experiment/dataset/PRBench_602_v1/data 2/PRBench_602_PC50_varstd.csv": "1dd5dc364895f173cf8676644dce7688a4eb60f79a3ac4382450191d93cf9b29",
+    "/Volumes/blablabla/计算机项目课/latest experiment/dataset/PRBench_602_v1/data 2/labels_summary_602.csv": "1ea8650bb4fb4aae372b2a235962bdbb40f53070f9e071dde9d7b5bcfd9830a0"
+  }
+}
