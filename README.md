@@ -2,6 +2,8 @@
 
 在金标评价（GS）有限、偏好评价（PB）较多时，用题干预测强模型相对弱模型的金标收益（GL），再按预测收益决定哪些题分给强模型。本仓库的主实验比较 **50 维变系数核路由器**、原 Fused 路由器和 Meta-Router 的 R-learner、DR-learner。
 
+[独立 PC50 核路由的跨数据集报告](standalone_pc50/README.md)记录了训练集带宽定标、两阶段模型实现，以及在 HealthBench 和 PRBench 602 上与 R-learner、DR-learner 的配对比较。
+
 ## 模型
 
 ![50 维 PC 路由器的 PB 预测与 GL 校正流程](docs/pc50-router.png)
