@@ -1,47 +1,51 @@
-# PRBench 602 路由实验
+# PRBench 602 模型路由
 
-[最新实验：相同 50 维 PC 输入下的路由比较](pc50_same_input/README.md)包含逐轮重拟合 PCA、固定留出和共享 PB 预测三组对照，以及完整代码、逐题预测和收益曲线。
+在金标评价（GS）有限、偏好评价（PB）较多时，用题干预测强模型相对弱模型的金标收益（GL），再按预测收益决定哪些题分给强模型。本仓库的主实验比较 **50 维变系数核路由器**、原 Fused 路由器和 Meta-Router 的 R-learner、DR-learner。
 
-602 道题使用 50 维特征，每轮随机留出 121 道测试题。每档使用种子 42–241，共 200 轮。训练使用预先基于全部 602 道题拟合的 PCA 特征和缩放后的 GL。评价使用原始 GL，在 20% 至 80% 的 61 个固定配额上计算相对共享 Random 的收益曲线面积并取逐轮平均。
+## 模型
 
-## 模型结构
+![50 维 PC 路由器的 PB 预测与 GL 校正流程](docs/pc50-router.png)
 
-![Extra Trees 预测 PB，GS 分支与 RBF 残差分支分别预测 GL，再加权融合](docs/routing-architecture.png)
+1. **预测 PB。** 在偏好训练集上用核岭回归从题干特征预测 PB。相似度取前 8、15、30 和 50 个主成分上四个 RBF 核的平均。
+2. **拟合 GL。** 用金标训练集联合学习基础分 $f(x)$ 和题目相关的系数 $a(x)$。令 $d(x)$ 为该题的预测 PB 减去金标训练集上的预测 PB 均值，最终路由分数为 $\widehat{GL}(x)=f(x)+a(x)d(x)$。
 
-图中的 51、52 表示包含标签的训练表列数。Extra Trees 接收 50 维题目特征，训练目标为真实 PB。预测出的 PB 与题目特征拼接后形成 51 维输入。
+预测新题时只需输入题干的 50 个主成分。两阶段的实现见 [router.py](pc50_same_input/router.py)。
 
-- **上路**用 GS 样本的真实 GL 作为目标，根据 51 维输入预测 GL。
-- **下路**用同样的输入训练 RBF 模型，拟合残差 `真实 GL − 预测 PB`。在 PB 样本上，将预测 PB 加上预测残差得到伪 GL。随后用 GS 样本的真实 GL 和 PB 样本的伪 GL 共同训练随机森林，输入为 50 维题目特征。
+## 主结果
 
-两路输出加权平均得到最终预测。GS 样本数为 `n` 时，下路权重为 `w = 1 / (1 + (n / 250)²)`，上路权重为 `1 − w`。
+PRBench 共 602 道题。每轮留出 121 道测试题，三个 GS 档位各运行 200 轮。各方法逐轮共用题目划分、50 维输入和随机基线。PCA 仅在当轮训练池上拟合，GL 训练缩放仅使用当轮可见标签。
 
-## 实验结果
+按预测 GL 排序，在强模型使用比例 20%～80% 的 61 个固定配额上，计算每道测试题相对共享随机基线的原始 GL 增益曲线面积，再对各轮取平均。AUC 越高越好。
 
-| GS 数量 | Fused | R-learner | DR-learner |
-|---:|---:|---:|---:|
-| 50 | 0.3117 | −0.2426 | 0.2838 |
-| 100 | 0.3487 | −0.0579 | 0.3338 |
-| 150 | 0.3875 | 0.1049 | 0.2990 |
+| GS 数量 | 原 Fused | R-learner | DR-learner | 新 50 维核路由 | 新路由相对 DR 的差值 |
+|---:|---:|---:|---:|---:|---:|
+| 50 | 0.3204 | −0.1923 | 0.2832 | **0.3823** | +0.0991 |
+| 100 | 0.3552 | −0.0088 | 0.3774 | **0.5780** | +0.2005 |
+| 150 | 0.4138 | 0.1594 | 0.3962 | **0.6578** | +0.2616 |
 
-## 实验结果图
+![三个 GS 档位的固定配额收益曲线](pc50_same_input/clean_rotating/gain_curves.png)
 
-横轴为主模型使用比例，纵轴为每道测试题相对随机路由的平均原始 GL 增益。
+[主实验汇总](pc50_same_input/clean_rotating/summary.csv) · [逐轮 AUC](pc50_same_input/clean_rotating/per_seed_auc.csv) · [配对差值](pc50_same_input/clean_rotating/paired.csv)
 
-### GS = 50
+## 消融与固定留出
 
-![GS 为 50 时三种路由方法的平均收益曲线](results/50G_comparison.png)
+| GS 数量 | 只用金标 | 全局 PB 系数 | 随题变化的 PB 系数 | 仅用前 8、15、30 维核的变系数版本 |
+|---:|---:|---:|---:|---:|
+| 50 | 0.3296 | 0.3432 | 0.3823 | 0.3985 |
+| 100 | 0.5259 | 0.5377 | 0.5780 | 0.6014 |
+| 150 | 0.6107 | 0.6215 | 0.6578 | 0.6845 |
 
-### GS = 100
+在每轮重抽测试题的实验里，变系数版的平均 AUC 在三个 GS 档均高于全局系数版。省去 50 维核的版本在这组实验里得分更高。另一个固定 121 题的对照中，新 50 维路由相对原 Fused 的平均差值依次为 +0.1261、+0.0856、+0.0471，按题目配对重抽样得到的三个 95% 区间均包含 0。这批固定留出题来自此前已经评估过的 PRBench 602 道题。
 
-![GS 为 100 时三种路由方法的平均收益曲线](results/100G_comparison.png)
+[完整实验说明](pc50_same_input/README.md) · [固定留出结果](pc50_same_input/holdout/summary.csv) · [固定留出置信区间](pc50_same_input/holdout/paired_task_bootstrap.csv) · [共享 PB 预测对照](pc50_same_input/shared_pb/summary.csv)
 
-### GS = 150
+## 复现主实验
 
-![GS 为 150 时三种路由方法的平均收益曲线](results/150G_comparison.png)
-
-完整汇总、逐轮预测、数据划分和曲线见 [results](results)。两份输入表位于 [dataset](dataset)。使用 Python 3.10，从仓库根目录运行以下命令。
+使用 Python 3.10，在仓库根目录运行以下命令。数据和原始向量已收入 [dataset](dataset)，执行时会重新生成 `pc50_same_input/clean_rotating/` 中的结果。
 
 ```sh
 python3 -m pip install -r requirements.txt
-OPENBLAS_NUM_THREADS=1 python3 code/run_fusion_comparison.py --n 50 100 150 --test-size 121 --seed 42 --runs 200 --output rerun
+OPENBLAS_NUM_THREADS=1 LOKY_MAX_CPU_COUNT=2 python3 pc50_same_input/run.py clean_rotating
 ```
+
+[原 Fused 的历史结果](results) · [原 Fused 结构图](docs/routing-architecture.png)
