@@ -1,0 +1,17 @@
+{
+  "n": [
+    100,
+    500,
+    1000
+  ],
+  "seeds": [
+    42,
+    241
+  ],
+  "test": 500,
+  "rows": 4988,
+  "features": "PC1..PC50 as released",
+  "unit": "table GL per test row, fixed quota AUC vs shared Random",
+  "source_sha256": "68277e5778238c1e9ae9ce8be3dceaf41648dbe875bed1e238f29ed451a3d686",
+  "router_sha256": "6634425e486b96fcbfe826d4ebd014697535f5a848bd0c6ad53c19636783ff06"
+}
