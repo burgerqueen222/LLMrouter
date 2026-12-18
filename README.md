@@ -4,6 +4,8 @@
 
 [独立 PC50 核路由的跨数据集报告](standalone_pc50/README.md)记录了训练集带宽定标、两阶段模型实现，以及在 HealthBench 和 PRBench 602 上与 R-learner、DR-learner 的配对比较。
 
+两阶段随机森林实验按数据集和金标预算选出的参数见 [两阶段随机森林调参结果](standalone_pc50/README.md#两阶段随机森林调参结果)。
+
 ## 模型
 
 ![50 维 PC 路由器的 PB 预测与 GL 校正流程](docs/pc50-router.png)
