@@ -57,3 +57,32 @@ OPENBLAS_NUM_THREADS=1 python -m standalone_pc50.evaluate prbench \
 ~~~
 
 可在 HealthBench 命令加上 <code>--seed 45</code>，或在 PRBench 命令加上 <code>--seed 42</code>，先复跑对应种子的所有 GS 档位。
+
+## PRBench 自适应 GL 选参
+
+复现实验时，可给评价命令加上 <code>--adaptive-gl --all-seeds</code>。这使用种子 42–241，每档 200 轮。PRBench 的两阶段路由采用 V2.1 启发的训练池中位数带宽，并在当轮 GS 上用带截距的闭式留一交叉验证选择 GL 正则化、PB 交互强度和 PB 基础系数。PC 前缀与是否标准化 PB 在 48 个开发种子上确定，另外 152 个种子用于配对复核。HealthBench 使用原来的冻结配置。
+
+[自适应 GL 代码](adaptive_gl.py) · [PRBench 冻结配置](adaptive_gl_settings.json)
+
+### 原方法流程图
+
+![独立 PC50 的训练和预测流程](../docs/standalone-pc50-flow.png)
+
+### PRBench 改进流程图
+
+![PRBench 的训练集带宽定标与 GS 留一选参](../docs/standalone-pc50-adaptive-gl-flow.png)
+
+### 配对结果
+
+每档使用相同的 200 个种子、同一组测试题和固定配额 AUC。HealthBench 的两列来自同一冻结配置的两次运行，逐轮结果一致。
+
+| 数据集 | GS 数量 | 原 PC50 | 自适应配置 | AUC 差值 |
+|---|---:|---:|---:|---:|
+| HealthBench | 100 | 0.022449 | 0.022449 | 0 |
+| HealthBench | 500 | 0.025080 | 0.025080 | 0 |
+| HealthBench | 1000 | 0.027630 | 0.027630 | 0 |
+| PRBench 602 | 50 | 0.414867 | 0.445461 | +0.030594 |
+| PRBench 602 | 100 | 0.571258 | 0.608035 | +0.036777 |
+| PRBench 602 | 150 | 0.668390 | 0.697891 | +0.029501 |
+
+PRBench 的总表包含 48 个选型种子。单看另外 152 个复核种子，三个档位分别提升 **+0.041240、+0.034100、+0.013802**。[PRBench 汇总](adaptive_results/prbench_summary.csv) · [HealthBench 汇总](adaptive_results/healthbench_summary.csv) · [PRBench 留出种子汇总](adaptive_results/prbench_holdout_summary.csv)

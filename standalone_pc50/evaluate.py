@@ -10,6 +10,7 @@ import numpy as np
 import pandas as pd
 from sklearn.decomposition import PCA
 
+from standalone_pc50.adaptive_gl import AdaptivePC50Router
 from standalone_pc50.model import HealthBenchKernelRouter
 
 HERE = Path(__file__).resolve().parent
@@ -56,15 +57,20 @@ def load_references(dataset, budgets):
     return baselines, predictions
 
 
-def compare(dataset, data_path, seed_subset):
+def compare(dataset, data_path, seed_subset, *, adaptive_gl=False, all_seeds=False):
     with (HERE / 'settings.json').open() as handle:
         settings = json.load(handle)[dataset]
     x, gl, pb = load_data(dataset, data_path, settings)
     budgets = sorted(map(int, settings['configs']))
     baselines, archived_predictions = load_references(dataset, budgets)
-    seeds = settings['seeds'] if seed_subset is None else seed_subset
-    if not set(seeds).issubset(settings['seeds']) or len(seeds) != len(set(seeds)):
+    allowed_seeds = list(range(42, 242)) if all_seeds else settings['seeds']
+    seeds = allowed_seeds if seed_subset is None else seed_subset
+    if not set(seeds).issubset(allowed_seeds) or len(seeds) != len(set(seeds)):
         raise ValueError('Choose distinct seeds from the documented evaluation set')
+    adaptations = {}
+    if adaptive_gl and dataset == 'prbench':
+        with (HERE / 'adaptive_gl_settings.json').open() as handle:
+            adaptations = json.load(handle)
     records = []
     for seed in seeds:
         test, pool = np.split(np.random.RandomState(seed).permutation(len(gl)), [settings['test_size']])
@@ -74,8 +80,13 @@ def compare(dataset, data_path, seed_subset):
             gold = gl[gs]
             if dataset == 'prbench':
                 gold = gold * (pb[pref].std() / gold.std())
-            model = HealthBenchKernelRouter().fit(
-                pcs[gs], gold, pcs[pref], pb[pref], config=settings['configs'][str(n)], seed=seed)
+            inputs = pcs[gs], gold, pcs[pref], pb[pref]
+            config = settings['configs'][str(n)]
+            if str(n) in adaptations:
+                model = AdaptivePC50Router().fit(*inputs, config=config, seed=seed,
+                                                 adaptation=adaptations[str(n)])
+            else:
+                model = HealthBenchKernelRouter().fit(*inputs, config=config, seed=seed)
             predicted = model.predict(pcs[test])
             archive = archived_predictions[n].loc[seed]
             np.testing.assert_array_equal(archive.row, test)
@@ -100,9 +111,12 @@ if __name__ == '__main__':
     parser.add_argument('dataset', choices=['healthbench','prbench'])
     parser.add_argument('--data', type=Path)
     parser.add_argument('--seed', type=int, action='append')
+    parser.add_argument('--all-seeds', action='store_true', help='Use the matched 200 seeds, 42 through 241')
+    parser.add_argument('--adaptive-gl', action='store_true', help='Enable the frozen PRBench adaptation')
     parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
-    per_seed = compare(args.dataset, args.data, args.seed)
+    per_seed = compare(args.dataset, args.data, args.seed,
+                       adaptive_gl=args.adaptive_gl, all_seeds=args.all_seeds)
     args.output.mkdir(parents=True, exist_ok=True)
     per_seed.to_csv(args.output / 'per_seed_auc.csv', index=False)
     summary = summarize(per_seed)

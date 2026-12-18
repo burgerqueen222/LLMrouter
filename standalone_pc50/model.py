@@ -21,6 +21,9 @@ def fit_kernel_map(pcs, train, seed, design):
     settings = ((8,.6), (15,.6), (30,.6), (50,.6), (15,2.), (50,2.))
     if design == 'local':
         settings = ((8,.15), (15,.25), (30,.35), (50,.45), (15,1.), (50,1.))
+    if design.startswith('median'):
+        dimension = int(design.removeprefix('median'))
+        settings = tuple((size, .35) for size in (8, 15, 30, 50) if size <= dimension)
     bandwidths = []
     for dimension, multiplier in settings:
         subset = coordinates[:, :dimension]
