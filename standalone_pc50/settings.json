@@ -8,7 +8,7 @@
         "label_encoding": 1,
         "interaction": 5.0,
         "gl_penalty": 3.0,
-        "prior_slope": 8.0
+        "prior_slope": 6.0
       },
       "500": {
         "design": "raw",
@@ -16,7 +16,7 @@
         "label_encoding": 1,
         "interaction": 5.0,
         "gl_penalty": 5.0,
-        "prior_slope": 2.0
+        "prior_slope": 4.0
       },
       "1000": {
         "design": "local",
@@ -192,7 +192,8 @@
         "label_encoding": 1,
         "interaction": 5.0,
         "gl_penalty": 3.0,
-        "prior_slope": 8.0
+        "prior_slope": 8.0,
+        "adaptive_prior_slope": 12.0
       },
       "100": {
         "design": "raw",
@@ -200,7 +201,8 @@
         "label_encoding": 1,
         "interaction": 5.0,
         "gl_penalty": 3.0,
-        "prior_slope": 8.0
+        "prior_slope": 8.0,
+        "adaptive_prior_slope": 10.0
       },
       "150": {
         "design": "raw",
@@ -208,7 +210,8 @@
         "label_encoding": 1,
         "interaction": 5.0,
         "gl_penalty": 3.0,
-        "prior_slope": 8.0
+        "prior_slope": 8.0,
+        "adaptive_prior_slope": 4.0
       }
     },
     "seeds": [

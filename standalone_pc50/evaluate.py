@@ -85,8 +85,10 @@ def compare(dataset, data_path, seed_subset, *, adaptive_gl=False, all_seeds=Fal
             if str(n) in adaptations:
                 model = AdaptivePC50Router().fit(*inputs, config=config, seed=seed,
                                                  adaptation=adaptations[str(n)])
+                prior_slope = model.slope_
             else:
                 model = HealthBenchKernelRouter().fit(*inputs, config=config, seed=seed)
+                prior_slope = config['prior_slope']
             predicted = model.predict(pcs[test])
             archive = archived_predictions[n].loc[seed]
             np.testing.assert_array_equal(archive.row, test)
@@ -94,7 +96,8 @@ def compare(dataset, data_path, seed_subset, *, adaptive_gl=False, all_seeds=Fal
                          for key, name in BASELINES.items()}
             for name, value in reference.items():
                 np.testing.assert_allclose(value, baselines.loc[(n,seed), name], atol=1e-12, rtol=0)
-            records.append(dict(n=n, seed=seed, standalone=auc(gl[test], predicted, seed), **reference))
+            records.append(dict(n=n, seed=seed, standalone=auc(gl[test], predicted, seed),
+                                prior_slope=prior_slope, **reference))
     return pd.DataFrame(records).sort_values(['n','seed'], ignore_index=True)
 
 

@@ -16,7 +16,7 @@ $$
 
 训练 GL 时先从真实 GL 减去 $a_0d(x)$，对剩余部分拟合带 PB 交互项的核岭回归。GL 核为 $K(x,x')+5d(x)d(x')[1+K(x,x')]$，其中 $K$ 是根据 PC 计算的语义核。预测时加回 $a_0d(x)$，用最终 GL 分数排序。每轮 PB 池和 GS 池互斥，测试题的真实标签只用于评价。[模型代码](model.py) · [冻结配置](settings.json)
 
-## 实验结果
+## 原冻结配置的实验结果
 
 每轮将测试题按分数排序，计算主模型覆盖比例从 20% 到 80% 时的累计 GL 收益，以测试题数归一化并减去同轮共享的 Random 曲线，再积分得到 AUC。表中是逐轮平均，越高越好。每个数据集内的三种方法共用同一批划分。两个数据集使用各自的 GL 单位。
 
@@ -58,9 +58,26 @@ OPENBLAS_NUM_THREADS=1 python -m standalone_pc50.evaluate prbench \
 
 可在 HealthBench 命令加上 <code>--seed 45</code>，或在 PRBench 命令加上 <code>--seed 42</code>，先复跑对应种子的所有 GS 档位。
 
-## PRBench 自适应 GL 选参
+## 按金标预算冻结 PB 先验系数
 
-复现实验时，可给评价命令加上 <code>--adaptive-gl --all-seeds</code>。这使用种子 42–241，每档 200 轮。PRBench 的两阶段路由采用 V2.1 启发的训练池中位数带宽，并在当轮 GS 上用带截距的闭式留一交叉验证选择 GL 正则化、PB 交互强度和 PB 基础系数。PC 前缀与是否标准化 PB 在 48 个开发种子上确定，另外 152 个种子用于配对复核。HealthBench 使用原来的冻结配置。
+同一数据集和金标预算下，42–241 这 200 个种子共用同一个 PB 先验系数 $a_0$。用开发划分的平均路由 AUC 从候选值 0、0.35、1、2、3、4、6、8、10、12、16、24、32 中选定每档系数。HealthBench 使用 24 个开发种子，PRBench 使用 48 个，两套数据各用另外 152 个种子复核。
+
+| 数据集 | GS 数量 | 固定 $a_0$ | 复核 AUC | 旧配置复核 AUC |
+|---|---:|---:|---:|---:|
+| HealthBench | 100 | 6 | 0.022552 | 0.022581 |
+| HealthBench | 500 | 4 | 0.025548 | 0.025160 |
+| HealthBench | 1000 | 0.35 | 0.027749 | 0.027749 |
+| PRBench 602 | 50 | 12 | 0.518286 | 0.394698 |
+| PRBench 602 | 100 | 10 | 0.651028 | 0.541801 |
+| PRBench 602 | 150 | 4 | 0.669072 | 0.624361 |
+
+HealthBench 用上面的评价命令加 `--all-seeds` 跑完整 200 轮。PRBench 加 `--adaptive-gl --all-seeds` 使用表中的固定先验，并继续在当轮 GS 上用留一均方误差选择 GL 岭惩罚和 PB 交互强度。PB 先验在交互强度为零时仍应用。PRBench 无 `--adaptive-gl` 的入口复现原 Standalone 配置。逐轮评价 CSV 的 `prior_slope` 列记录实际使用的系数。
+
+使用 `python -m standalone_pc50.tune_prior healthbench --data /path/to/1_PC50_varstd.csv --output slope_results` 和 `python -m standalone_pc50.tune_prior prbench --output slope_results` 复算候选网格。论文中应把 152 个复核轮的结果与含开发划分的 200 轮均值分别报告。
+
+## 历史结果
+
+下列流程图和配对表对应旧版本的 PRBench 自适应配置。旧版在当轮 GS 上用留一均方误差联合选择 GL 岭惩罚、PB 交互强度和 PB 先验系数。
 
 [自适应 GL 代码](adaptive_gl.py) · [PRBench 冻结配置](adaptive_gl_settings.json)
 

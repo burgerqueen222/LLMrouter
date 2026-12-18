@@ -54,13 +54,14 @@ def fit_gl(basis, gs, test, gold, predicted_pb, mode, strengths, penalties, slop
                         prior_slope=slope)
 
 
-def select_gl(semantic, interaction, gold, centered_pb, strengths, penalties, slopes):
+def select_gl(semantic, interaction, gold, centered_pb, strengths, penalties, slopes,
+              *, prior_at_zero_interaction=False):
     candidates = (
         (error, strength, penalty, slope)
         for strength in strengths
         for error, penalty, slope in loo_options(
             semantic + strength * interaction, gold, centered_pb, penalties,
-            slopes if strength > 0 else (0.,))
+            slopes if strength > 0 or prior_at_zero_interaction else (0.,))
     )
     return min(candidates, key=lambda entry: entry[0])
 
@@ -95,8 +96,12 @@ class AdaptivePC50Router(HealthBenchKernelRouter):
         self.gs_pb_ = centered / self.pb_scale_
         semantic = self.gs_features_ @ self.gs_features_.T
         interaction = np.outer(self.gs_pb_, self.gs_pb_) * (1. + semantic)
+        prior = config.get('adaptive_prior_slope', config['prior_slope'])
         _, self.strength_, penalty, self.slope_ = select_gl(
-            semantic, interaction, gs_gl, centered, *search_space(self.mode_, slope_rule, config['prior_slope']))
+            semantic, interaction, gs_gl, centered,
+            *search_space(self.mode_, slope_rule, prior),
+            prior_at_zero_interaction=(slope_rule == 'fixed'),
+        )
         self.bias_, self.weights_ = self.ridge(semantic + self.strength_ * interaction,
                                                gs_gl - self.slope_ * centered, penalty)
         return self

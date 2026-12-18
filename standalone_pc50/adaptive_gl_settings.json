@@ -1,5 +1,5 @@
 {
-  "50": ["median50", 1, 2.0, "standardized", "select"],
-  "100": ["median15", 1, 8.0, "raw", "select"],
-  "150": ["median15", 1, 2.0, "standardized", "select"]
+  "50": ["median50", 1, 2.0, "standardized", "fixed"],
+  "100": ["median15", 1, 8.0, "raw", "fixed"],
+  "150": ["median15", 1, 2.0, "standardized", "fixed"]
 }
